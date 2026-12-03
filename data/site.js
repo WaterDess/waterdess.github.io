@@ -815,6 +815,15 @@ window.TANG_SITE = {
   },
   publications: [
     {
+      title: "Accelerated hydrological wet-to-dry transitions and their driving mechanisms over Africa",
+      authors: "Gurara, M. A., Zhao, G., Liu, X., Xu, X., Gaffney, P. P. J., and Tang, Q.",
+      journal: "Hydrology and Earth System Sciences",
+      details: "30, 7545–7569",
+      date: "2026-12-03",
+      year: 2026,
+      url: "https://hess.copernicus.org/articles/30/7545/2026/"
+    },
+    {
       title: "Inaugural editorial: freshwater in the Earth system",
       authors: "Tang, Q., and Rulli, M. C.",
       journal: "npj Hydrosphere",
