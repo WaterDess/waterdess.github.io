@@ -815,6 +815,15 @@ window.TANG_SITE = {
   },
   publications: [
     {
+      title: "Projecting groundwater nitrate dynamics in a densely populated plain using integrated climate, land-use, and hydrogeological data under CMIP6 scenarios",
+      authors: "Alizadeh, M., Noori, R., Omidvar, B., Shahvaran, A. R., Radosavljevic, J., Khalilzadeh Poshtegal, M., Delavar, M., Zhou, Y., Fan, X., Zhang, Y., Qin, B., and Tang, Q.",
+      journal: "Journal of Environmental Management",
+      details: "421, 131552",
+      date: "2027-01-10",
+      year: 2027,
+      url: "https://doi.org/10.1016/j.jenvman.2026.131552"
+    },
+    {
       title: "Accelerated hydrological wet-to-dry transitions and their driving mechanisms over Africa",
       authors: "Gurara, M. A., Zhao, G., Liu, X., Xu, X., Gaffney, P. P. J., and Tang, Q.",
       journal: "Hydrology and Earth System Sciences",
